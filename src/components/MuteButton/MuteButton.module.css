@@ -1,0 +1,24 @@
+.muteButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: fixed;
+  top: var(--space-sm);
+  left: var(--space-sm);
+  width: 24px;
+  height: 24px;
+  z-index: 50;
+  color: var(--color-black-40);
+  transition: color var(--transition-fast);
+}
+
+.muteButton:hover {
+  color: var(--color-black-100);
+}
+
+@media (min-width: 1024px) {
+  .muteButton {
+    top: var(--space-md);
+    left: var(--space-md);
+  }
+}

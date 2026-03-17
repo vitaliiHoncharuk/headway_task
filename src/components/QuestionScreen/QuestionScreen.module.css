@@ -1,0 +1,44 @@
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  justify-content: space-between;
+  min-height: 0;
+}
+
+.question {
+  font-size: var(--font-size-desktop-question);
+  font-weight: var(--font-weight-semibold);
+  line-height: var(--line-height);
+  color: var(--color-black-100);
+  max-width: 624px;
+}
+
+.answers {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-lg) 0;
+  max-width: 843px;
+}
+
+/* Mobile */
+@media (max-width: 1023px) {
+  .wrapper {
+    justify-content: space-between;
+    align-items: center;
+    padding-top: calc(var(--space-3xl) + var(--space-xs));
+    padding-bottom: var(--space-sm);
+  }
+
+  .question {
+    text-align: center;
+    max-width: none;
+    font-size: var(--font-size-mobile-question);
+  }
+
+  .answers {
+    grid-template-columns: 1fr;
+    gap: var(--space-xs);
+    width: 100%;
+  }
+}

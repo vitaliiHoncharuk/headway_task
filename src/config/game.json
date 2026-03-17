@@ -1,0 +1,295 @@
+{
+  "gameName": "Who wants to be a millionaire?",
+  "currency": "$",
+  "prizes": [
+    {
+      "questionNumber": 1,
+      "amount": "$500",
+      "value": 500,
+      "isMilestone": false
+    },
+    {
+      "questionNumber": 2,
+      "amount": "$1,000",
+      "value": 1000,
+      "isMilestone": true
+    },
+    {
+      "questionNumber": 3,
+      "amount": "$2,000",
+      "value": 2000,
+      "isMilestone": false
+    },
+    {
+      "questionNumber": 4,
+      "amount": "$4,000",
+      "value": 4000,
+      "isMilestone": false
+    },
+    {
+      "questionNumber": 5,
+      "amount": "$8,000",
+      "value": 8000,
+      "isMilestone": false
+    },
+    {
+      "questionNumber": 6,
+      "amount": "$16,000",
+      "value": 16000,
+      "isMilestone": true
+    },
+    {
+      "questionNumber": 7,
+      "amount": "$32,000",
+      "value": 32000,
+      "isMilestone": false
+    },
+    {
+      "questionNumber": 8,
+      "amount": "$64,000",
+      "value": 64000,
+      "isMilestone": false
+    },
+    {
+      "questionNumber": 9,
+      "amount": "$125,000",
+      "value": 125000,
+      "isMilestone": false
+    },
+    {
+      "questionNumber": 10,
+      "amount": "$250,000",
+      "value": 250000,
+      "isMilestone": false
+    },
+    {
+      "questionNumber": 11,
+      "amount": "$500,000",
+      "value": 500000,
+      "isMilestone": true
+    },
+    {
+      "questionNumber": 12,
+      "amount": "$1,000,000",
+      "value": 1000000,
+      "isMilestone": true
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "text": "What does HTML stand for?",
+      "answers": [
+        {
+          "id": "q1a1",
+          "text": "Hyper Text Markup Language",
+          "isCorrect": true
+        },
+        {
+          "id": "q1a2",
+          "text": "High Tech Modern Language",
+          "isCorrect": false
+        },
+        {
+          "id": "q1a3",
+          "text": "Home Tool Markup Language",
+          "isCorrect": false
+        },
+        {
+          "id": "q1a4",
+          "text": "Hyperlink Text Management Language",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "text": "Which CSS property is used to change the text color?",
+      "answers": [
+        { "id": "q2a1", "text": "font-color", "isCorrect": false },
+        { "id": "q2a2", "text": "text-color", "isCorrect": false },
+        { "id": "q2a3", "text": "color", "isCorrect": true },
+        { "id": "q2a4", "text": "foreground-color", "isCorrect": false }
+      ]
+    },
+    {
+      "id": "q3",
+      "text": "Which company developed JavaScript?",
+      "answers": [
+        { "id": "q3a1", "text": "Microsoft", "isCorrect": false },
+        { "id": "q3a2", "text": "Netscape", "isCorrect": true },
+        { "id": "q3a3", "text": "Google", "isCorrect": false },
+        { "id": "q3a4", "text": "Sun Microsystems", "isCorrect": false }
+      ]
+    },
+    {
+      "id": "q4",
+      "text": "What does 'typeof null' return in JavaScript?",
+      "answers": [
+        { "id": "q4a1", "text": "\"null\"", "isCorrect": false },
+        { "id": "q4a2", "text": "\"undefined\"", "isCorrect": false },
+        { "id": "q4a3", "text": "\"object\"", "isCorrect": true },
+        { "id": "q4a4", "text": "\"boolean\"", "isCorrect": false }
+      ]
+    },
+    {
+      "id": "q5",
+      "text": "Which hook is used for side effects in React?",
+      "answers": [
+        { "id": "q5a1", "text": "useState", "isCorrect": false },
+        { "id": "q5a2", "text": "useEffect", "isCorrect": true },
+        { "id": "q5a3", "text": "useContext", "isCorrect": false },
+        { "id": "q5a4", "text": "useCallback", "isCorrect": false },
+        { "id": "q5a5", "text": "useReducer", "isCorrect": false }
+      ]
+    },
+    {
+      "id": "q6",
+      "text": "What is the virtual DOM?",
+      "answers": [
+        {
+          "id": "q6a1",
+          "text": "A direct copy of the browser DOM",
+          "isCorrect": false
+        },
+        {
+          "id": "q6a2",
+          "text": "A lightweight JavaScript representation of the real DOM",
+          "isCorrect": true
+        },
+        {
+          "id": "q6a3",
+          "text": "A server-side rendering technique",
+          "isCorrect": false
+        },
+        { "id": "q6a4", "text": "A CSS optimization tool", "isCorrect": false }
+      ]
+    },
+    {
+      "id": "q7",
+      "text": "What does TypeScript add to JavaScript?",
+      "answers": [
+        {
+          "id": "q7a1",
+          "text": "Runtime performance improvements",
+          "isCorrect": false
+        },
+        { "id": "q7a2", "text": "Static type checking", "isCorrect": true },
+        {
+          "id": "q7a3",
+          "text": "Built-in database support",
+          "isCorrect": false
+        },
+        {
+          "id": "q7a4",
+          "text": "Automatic memory management",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "q8",
+      "text": "What is the purpose of Next.js 'use client' directive?",
+      "answers": [
+        {
+          "id": "q8a1",
+          "text": "To enable server-side rendering",
+          "isCorrect": false
+        },
+        {
+          "id": "q8a2",
+          "text": "To mark a component as a Client Component",
+          "isCorrect": true
+        },
+        {
+          "id": "q8a3",
+          "text": "To import client-side libraries",
+          "isCorrect": false
+        },
+        {
+          "id": "q8a4",
+          "text": "To disable static generation",
+          "isCorrect": false
+        },
+        {
+          "id": "q8a5",
+          "text": "To enable hot module replacement",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "q9",
+      "text": "Which HTTP status code means 'Not Found'?",
+      "answers": [
+        { "id": "q9a1", "text": "200", "isCorrect": false },
+        { "id": "q9a2", "text": "301", "isCorrect": false },
+        { "id": "q9a3", "text": "404", "isCorrect": true },
+        { "id": "q9a4", "text": "500", "isCorrect": false }
+      ]
+    },
+    {
+      "id": "q10",
+      "text": "What is the CSS Box Model order from inside out?",
+      "answers": [
+        {
+          "id": "q10a1",
+          "text": "Content, Padding, Border, Margin",
+          "isCorrect": true
+        },
+        {
+          "id": "q10a2",
+          "text": "Content, Margin, Border, Padding",
+          "isCorrect": false
+        },
+        {
+          "id": "q10a3",
+          "text": "Content, Border, Padding, Margin",
+          "isCorrect": false
+        },
+        {
+          "id": "q10a4",
+          "text": "Margin, Border, Padding, Content",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "q11",
+      "text": "What does the 'key' prop do in React lists?",
+      "answers": [
+        {
+          "id": "q11a1",
+          "text": "Encrypts the component data",
+          "isCorrect": false
+        },
+        {
+          "id": "q11a2",
+          "text": "Sets a unique CSS identifier",
+          "isCorrect": false
+        },
+        {
+          "id": "q11a3",
+          "text": "Helps React identify which items changed",
+          "isCorrect": true
+        },
+        {
+          "id": "q11a4",
+          "text": "Defines the render priority",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "q12",
+      "text": "What is the time complexity of binary search?",
+      "answers": [
+        { "id": "q12a1", "text": "O(n)", "isCorrect": false },
+        { "id": "q12a2", "text": "O(log n)", "isCorrect": true },
+        { "id": "q12a3", "text": "O(n log n)", "isCorrect": false },
+        { "id": "q12a4", "text": "O(1)", "isCorrect": false },
+        { "id": "q12a5", "text": "O(n²)", "isCorrect": false }
+      ]
+    }
+  ]
+}

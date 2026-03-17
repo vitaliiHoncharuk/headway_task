@@ -1,0 +1,84 @@
+:root {
+  --color-black-100: #1c1c21;
+  --color-black-40: #d0d0d8;
+  --color-black-5: #f5f5f7;
+  --color-orange-100: #ff8b37;
+  --color-orange-80: #ffac70;
+  --color-orange-120: #e87928;
+  --color-orange-5: #fff3eb;
+  --color-white-100: #ffffff;
+  --color-green-100: #47d867;
+  --color-green-5: #e6faea;
+  --color-red-100: #ec6259;
+  --color-red-5: #fdeeed;
+
+  --font-weight-regular: 400;
+  --font-weight-semibold: 600;
+  --line-height: 1.16;
+
+  --space-xs: 8px;
+  --space-sm: 16px;
+  --space-md: 24px;
+  --space-lg: 32px;
+  --space-xl: 48px;
+  --space-2xl: 64px;
+  --space-3xl: 80px;
+
+  --radius-button: 12px;
+  --radius-button-mobile: 8px;
+
+  --font-size-desktop-headline: clamp(56px, 3.89vw, 72px);
+  --font-size-desktop-question: clamp(32px, 2.22vw, 42px);
+  --font-size-desktop-button: clamp(20px, 1.39vw, 26px);
+  --font-size-desktop-option: clamp(20px, 1.39vw, 26px);
+  --font-size-mobile-question: 18px;
+  --font-size-mobile-button: 14px;
+  --font-size-mobile-option: 14px;
+
+  --height-answer-desktop: clamp(72px, 5vw, 96px);
+  --height-answer-mobile: 56px;
+  --height-button-mobile: 48px;
+  --height-step-desktop: clamp(40px, 2.78vw, 52px);
+  --height-step-mobile: 32px;
+
+  --padding-answer-desktop: clamp(48px, 3.33vw, 64px);
+  --padding-answer-mobile: 40px;
+
+  --color-overlay: rgba(0, 0, 0, 0.5);
+
+  --transition-fast: 150ms ease;
+  --transition-normal: 250ms ease;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  color: var(--color-black-100);
+  background: var(--color-black-5);
+  line-height: var(--line-height);
+  min-height: 100dvh;
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+  border: none;
+  background: none;
+  color: inherit;
+}
+
+button:focus-visible {
+  outline: 2px solid var(--color-orange-100);
+  outline-offset: 2px;
+}

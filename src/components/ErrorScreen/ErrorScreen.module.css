@@ -1,0 +1,124 @@
+.wrapper {
+  position: relative;
+  width: 100%;
+  min-height: 100dvh;
+  overflow: hidden;
+  background: var(--color-white-100);
+}
+
+.backgroundShape {
+  position: absolute;
+  width: 200%;
+  height: 200%;
+  top: -50%;
+  right: -75%;
+  background: var(--color-orange-5);
+  transform: rotate(-12deg);
+  transform-origin: center center;
+  z-index: 0;
+}
+
+.content {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  max-width: 1440px;
+  margin: 0 auto;
+  min-height: 100dvh;
+  padding: 0 var(--space-3xl);
+  gap: var(--space-lg);
+}
+
+.illustrationWrapper {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.illustration {
+  width: 100%;
+  max-width: 624px;
+  height: auto;
+}
+
+.textSection {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-sm);
+}
+
+.title {
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  font-weight: var(--font-weight-semibold);
+  line-height: var(--line-height);
+  color: var(--color-black-100);
+}
+
+.subtitle {
+  font-size: clamp(1.125rem, 2.2vw, 1.5rem);
+  font-weight: var(--font-weight-regular);
+  line-height: var(--line-height);
+  color: var(--color-black-40);
+}
+
+/* Mobile */
+@media (max-width: 1023px) {
+  .content {
+    flex-direction: column;
+    justify-content: center;
+    padding: var(--space-xl) var(--space-sm);
+    gap: var(--space-xl);
+  }
+
+  .illustrationWrapper {
+    flex: none;
+  }
+
+  .illustration {
+    max-width: 280px;
+  }
+
+  .textSection {
+    align-items: center;
+    text-align: center;
+    gap: var(--space-xs);
+  }
+}
+
+.retryButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: clamp(240px, 20.6vw, 360px);
+  height: clamp(48px, 4.44vw, 72px);
+  background: var(--color-orange-100);
+  color: var(--color-white-100);
+  font-size: clamp(1rem, 1.39vw, 1.25rem);
+  font-weight: var(--font-weight-semibold);
+  border-radius: var(--radius-button);
+  border: none;
+  cursor: pointer;
+  transition: background var(--transition-fast);
+  margin-top: var(--space-lg);
+}
+
+.retryButton:hover {
+  background: var(--color-orange-80);
+}
+
+.retryButton:active {
+  background: var(--color-orange-120);
+}
+
+@media (max-width: 1023px) {
+  .retryButton {
+    width: min(288px, calc(100% - 32px));
+    height: var(--height-button-mobile);
+    font-size: var(--font-size-mobile-button);
+    border-radius: var(--radius-button-mobile);
+  }
+}

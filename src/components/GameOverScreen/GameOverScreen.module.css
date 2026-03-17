@@ -1,0 +1,126 @@
+.wrapper {
+  position: relative;
+  width: 100%;
+  min-height: 100dvh;
+  overflow: hidden;
+  background: var(--color-black-5);
+}
+
+.content {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  max-width: 1440px;
+  margin: 0 auto;
+  min-height: 100dvh;
+  padding: 0 var(--space-3xl);
+  gap: var(--space-lg);
+}
+
+.illustrationWrapper {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.illustration {
+  width: 100%;
+  max-width: 624px;
+  height: auto;
+}
+
+.textSection {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-2xl);
+}
+
+.scoreSection {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+}
+
+.scoreLabel {
+  font-size: clamp(1.5rem, 2.22vw, 2rem);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-black-100);
+  line-height: var(--line-height);
+}
+
+.scoreAmount {
+  font-size: clamp(2rem, 3.89vw, 3.5rem);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-black-100);
+  line-height: var(--line-height);
+}
+
+.restartButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: clamp(240px, 20.6vw, 360px);
+  height: clamp(48px, 4.44vw, 72px);
+  background: var(--color-orange-100);
+  color: var(--color-white-100);
+  font-size: clamp(1rem, 1.39vw, 1.25rem);
+  font-weight: var(--font-weight-semibold);
+  border-radius: var(--radius-button);
+  border: none;
+  cursor: pointer;
+  transition: background var(--transition-fast);
+}
+
+.restartButton:hover {
+  background: var(--color-orange-80);
+}
+
+.restartButton:active {
+  background: var(--color-orange-120);
+}
+
+/* Mobile */
+@media (max-width: 1023px) {
+  .content {
+    flex-direction: column;
+    justify-content: center;
+    padding: var(--space-xl) var(--space-sm);
+    gap: var(--space-xl);
+    flex: 1;
+  }
+
+  .illustrationWrapper {
+    flex: none;
+  }
+
+  .illustration {
+    max-width: min(288px, 90vw);
+  }
+
+  .textSection {
+    flex: 1;
+    align-items: center;
+    text-align: center;
+    gap: var(--space-lg);
+  }
+
+  .scoreLabel {
+    font-size: var(--font-size-mobile-question);
+  }
+
+  .scoreAmount {
+    font-size: clamp(2rem, 5vw, 3.5rem);
+  }
+
+  .restartButton {
+    width: min(288px, calc(100% - 32px));
+    height: var(--height-button-mobile);
+    font-size: var(--font-size-mobile-button);
+    border-radius: var(--radius-button-mobile);
+    margin-top: auto;
+  }
+}

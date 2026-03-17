@@ -1,0 +1,62 @@
+.wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 40px;
+}
+
+.hexagonSvgDesktop {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.hexagonSvgMobile {
+  display: none;
+}
+
+.amount {
+  position: relative;
+  z-index: 1;
+  font-size: clamp(1rem, 1.39vw, 1.25rem);
+  font-weight: var(--font-weight-regular);
+  line-height: var(--line-height);
+  color: var(--color-black-100);
+  transition:
+    color var(--transition-fast),
+    font-weight var(--transition-fast);
+}
+
+.current .amount {
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-orange-100);
+}
+
+.finished .amount {
+  color: var(--color-black-40);
+}
+
+/* Mobile */
+@media (max-width: 1023px) {
+  .wrapper {
+    height: var(--height-step-mobile);
+  }
+
+  .hexagonSvgDesktop {
+    display: none;
+  }
+
+  .hexagonSvgMobile {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+  }
+
+  .amount {
+    font-size: var(--font-size-mobile-option);
+  }
+}

@@ -1,0 +1,53 @@
+.gameLayout {
+  display: grid;
+  grid-template-columns: 1fr clamp(376px, 26vw, 480px);
+  min-height: 100dvh;
+  background: var(--color-black-5);
+}
+
+.mainArea {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 100dvh;
+  padding: clamp(80px, 9.2vw, 133px) var(--space-3xl) 122px;
+}
+
+.menuButton {
+  display: none;
+}
+
+/* Mobile */
+@media (max-width: 1023px) {
+  .gameLayout {
+    grid-template-columns: 1fr;
+  }
+
+  .mainArea {
+    padding: var(--space-sm);
+    padding-top: var(--space-xl);
+    justify-content: flex-start;
+    gap: var(--space-lg);
+  }
+
+  .menuButton {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: fixed;
+    top: var(--space-sm);
+    right: var(--space-sm);
+    width: 24px;
+    height: 24px;
+    z-index: 50;
+    color: var(--color-black-100);
+  }
+}
+
+/* 4K scaling */
+@media (min-width: 2560px) {
+  .gameLayout {
+    max-width: 1920px;
+    margin: 0 auto;
+  }
+}

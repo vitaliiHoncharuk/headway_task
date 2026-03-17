@@ -1,0 +1,229 @@
+.wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: 100%;
+  height: var(--height-answer-desktop);
+  padding: 0;
+  cursor: pointer;
+  background: none;
+  border: none;
+}
+
+.wrapper:disabled {
+  cursor: default;
+}
+
+.inactive {
+  --hex-stroke: var(--color-black-40);
+  --hex-fill: var(--color-white-100);
+}
+
+.inactive:not(:disabled):hover {
+  --hex-stroke: var(--color-orange-100);
+}
+
+.selected {
+  --hex-stroke: var(--color-orange-100);
+  --hex-fill: var(--color-orange-5);
+}
+
+.correct {
+  --hex-stroke: var(--color-green-100);
+  --hex-fill: var(--color-green-5);
+}
+
+.wrong {
+  --hex-stroke: var(--color-red-100);
+  --hex-fill: var(--color-red-5);
+}
+
+.hexSvgDesktop {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.hexCss {
+  display: none;
+}
+
+.hexShape {
+  fill: var(--hex-fill);
+  stroke: var(--hex-stroke);
+  stroke-width: 1;
+}
+
+.hexLine {
+  stroke: var(--hex-stroke);
+  stroke-width: 1;
+}
+
+@keyframes blinkShape {
+  0%,
+  100% {
+    fill: var(--color-orange-5);
+    stroke: var(--color-orange-100);
+  }
+  50% {
+    fill: var(--color-white-100);
+    stroke: var(--color-black-40);
+  }
+}
+
+@keyframes blinkLine {
+  0%,
+  100% {
+    stroke: var(--color-orange-100);
+  }
+  50% {
+    stroke: var(--color-black-40);
+  }
+}
+
+.selected .hexShape {
+  animation: blinkShape 0.4s ease-in-out infinite;
+}
+
+.selected .hexLine {
+  animation: blinkLine 0.4s ease-in-out infinite;
+}
+
+.wrapper:focus-visible {
+  outline: 2px solid var(--color-orange-100);
+  outline-offset: 4px;
+  border-radius: 4px;
+}
+
+.content {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  gap: var(--space-xs);
+  padding-left: var(--padding-answer-desktop);
+  padding-right: var(--padding-answer-desktop);
+  width: 100%;
+  overflow: hidden;
+}
+
+.label {
+  font-size: var(--font-size-desktop-option);
+  font-weight: var(--font-weight-semibold);
+  line-height: var(--line-height);
+  color: var(--color-orange-100);
+  flex-shrink: 0;
+}
+
+.text {
+  font-size: var(--font-size-desktop-option);
+  font-weight: var(--font-weight-regular);
+  line-height: var(--line-height);
+  color: var(--color-black-100);
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* Mobile */
+@media (max-width: 1023px) {
+  .wrapper {
+    height: var(--height-answer-mobile);
+  }
+
+  .hexSvgDesktop {
+    display: none;
+  }
+
+  /* Horizontal line spanning full width at midpoint */
+  .wrapper::before {
+    content: '';
+    position: absolute;
+    top: calc(50% - 0.5px);
+    left: 0;
+    right: 0;
+    height: 1px;
+    background: var(--hex-stroke);
+  }
+
+  /* Hexagonal border shape (stroke color) */
+  .hexCss {
+    display: block;
+    position: absolute;
+    inset: 0 16px;
+    background: var(--hex-stroke);
+    clip-path: polygon(
+      0 50%,
+      26px 0,
+      calc(100% - 26px) 0,
+      100% 50%,
+      calc(100% - 26px) 100%,
+      26px 100%
+    );
+    z-index: 1;
+  }
+
+  /* Hexagonal fill (inset by 1px for border effect) */
+  .hexCss::before {
+    content: '';
+    position: absolute;
+    inset: 1px;
+    background: var(--hex-fill);
+    clip-path: polygon(
+      0 50%,
+      25px 0,
+      calc(100% - 25px) 0,
+      100% 50%,
+      calc(100% - 25px) 100%,
+      25px 100%
+    );
+  }
+
+  .content {
+    padding-left: var(--padding-answer-mobile);
+    padding-right: var(--padding-answer-mobile);
+  }
+
+  .label {
+    font-size: var(--font-size-mobile-option);
+  }
+
+  .text {
+    font-size: var(--font-size-mobile-option);
+  }
+
+  /* Selected blink animations for CSS hexagon */
+  @keyframes blinkCssStroke {
+    0%,
+    100% {
+      background-color: var(--color-orange-100);
+    }
+    50% {
+      background-color: var(--color-black-40);
+    }
+  }
+
+  @keyframes blinkCssFill {
+    0%,
+    100% {
+      background-color: var(--color-orange-5);
+    }
+    50% {
+      background-color: var(--color-white-100);
+    }
+  }
+
+  .selected::before {
+    animation: blinkCssStroke 0.4s ease-in-out infinite;
+  }
+
+  .selected .hexCss {
+    animation: blinkCssStroke 0.4s ease-in-out infinite;
+  }
+
+  .selected .hexCss::before {
+    animation: blinkCssFill 0.4s ease-in-out infinite;
+  }
+}
